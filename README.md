@@ -6,11 +6,28 @@ My Neovim setup, built on [LazyVim](https://www.lazyvim.org).
 
 ### Prerequisites (macOS)
 
+On a fresh Mac, install the Xcode Command Line Tools and [Homebrew](https://brew.sh) first:
+
 ```sh
 xcode-select --install
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+On Apple Silicon, Homebrew lives in `/opt/homebrew` and isn't on your `PATH` yet. Add it, then open a new terminal:
+
+```sh
+echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile
+eval "$(/opt/homebrew/bin/brew shellenv)"
+```
+
+Then install the tools and a Nerd Font:
+
+```sh
 brew install neovim git ripgrep fd fzf tree-sitter-cli lazygit
 brew install --cask font-jetbrains-mono-nerd-font
 ```
+
+Set **JetBrainsMono Nerd Font** as your terminal's font (for example Terminal → Settings → Profiles → Text, or your terminal's font setting). Without it, icons show up as boxes.
 
 | Tool | Why it's needed |
 |---|---|
